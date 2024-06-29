@@ -13,3 +13,6 @@
 * Micrometer Mastery: Unleash Advanced Observability in your JVM Apps
   * https://speakerdeck.com/jonatan_ivanov/2024-05-31-spring-io-micrometer-mastery-unleash-advanced-observability-in-your-jvm-apps
   * https://github.com/jonatan-ivanov/teahouse/tree/2024-springio
+* Platform Engineering with Spring Boot 
+  * https://speakerdeck.com/thombergs/platform-engineering-with-spring-boot
+  * https://github.com/thombergs/platform-engineering
