@@ -19,3 +19,5 @@
 * Implementing Domain Driven Design with Spring  
   * https://speakerdeck.com/maciejwalkowiak/implementing-domain-driven-design-with-spring
   * https://github.com/maciejwalkowiak/implementing-ddd-with-spring-talk
+* The Modern Monolith, with Spring Modulith
+  * https://www.youtube.com/watch?v=Pae2D4XcEIg
