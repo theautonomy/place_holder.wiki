@@ -6,3 +6,7 @@
 * Beyond Built-in: Advanced Testing Techniques for Spring Boot Applications
   * https://res.cloudinary.com/innoq/image/upload/v1/uploads-production/4r4gzdxtlhmu6l7vatfmmcc1h3du
   * https://github.com/mvitz/beyond-spring-boot-testing/tree/main
+* Secure. Test. Repeat A guide to Spring Security integration testing
+  * https://2024.springio.net/slides/secure-test-repeat-a-guide-to-spring-security-integration-testing-springio24.pdf
+* Introducing Spring AI
+  * https://2024.springio.net/slides/introducing-spring-ai-springio24.pdf
