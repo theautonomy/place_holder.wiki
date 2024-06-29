@@ -16,3 +16,6 @@
 * Platform Engineering with Spring Boot 
   * https://speakerdeck.com/thombergs/platform-engineering-with-spring-boot
   * https://github.com/thombergs/platform-engineering
+* Implementing Domain Driven Design with Spring  
+  * https://speakerdeck.com/maciejwalkowiak/implementing-domain-driven-design-with-spring
+  * https://github.com/maciejwalkowiak/implementing-ddd-with-spring-talk
