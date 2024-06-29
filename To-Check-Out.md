@@ -10,3 +10,6 @@
   * https://2024.springio.net/slides/secure-test-repeat-a-guide-to-spring-security-integration-testing-springio24.pdf
 * Introducing Spring AI
   * https://2024.springio.net/slides/introducing-spring-ai-springio24.pdf
+* Micrometer Mastery: Unleash Advanced Observability in your JVM Apps
+  * https://speakerdeck.com/jonatan_ivanov/2024-05-31-spring-io-micrometer-mastery-unleash-advanced-observability-in-your-jvm-apps
+  * https://github.com/jonatan-ivanov/teahouse/tree/2024-springio
