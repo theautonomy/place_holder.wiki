@@ -21,3 +21,5 @@
   * https://github.com/maciejwalkowiak/implementing-ddd-with-spring-talk
 * The Modern Monolith, with Spring Modulith
   * https://www.youtube.com/watch?v=Pae2D4XcEIg
+* Build faster persistence layers with Spring Data JPA 3
+  * https://2024.springio.net/slides/build-faster-persistence-layers-with-spring-data-jpa-3-springio24.pdf
