@@ -15,6 +15,8 @@
 * https://github.com/piomin/spring-ai-showcase
 * https://github.com/habuma/tpapi-mcp-server
 
+* https://github.com/thecodemonkey/SimilaritySearch/tree/main
+
 ## Articles
 * https://blogs.vmware.com/tanzu/production-worthy-ai-with-spring-ai-1-0/
 * https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
