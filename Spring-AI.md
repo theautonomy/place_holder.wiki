@@ -8,7 +8,12 @@
 * https://github.com/kousen/springaiexamples
 * https://github.com/Azure-Samples/spring-ai-azure-workshop
 * https://github.com/michaelisvy/demo-spring-ai
-* 
+* https://github.com/spring-projects/spring-ai-examples
+* https://github.com/piomin/spring-ai-apps
+* https://github.com/habuma/spring-ai-examples
+* https://github.com/Kehrlann/spring-ai-mcp-authorization-demo
+* https://github.com/piomin/spring-ai-showcase
+* https://github.com/habuma/tpapi-mcp-server
 
 ## Articles
 * https://blogs.vmware.com/tanzu/production-worthy-ai-with-spring-ai-1-0/
