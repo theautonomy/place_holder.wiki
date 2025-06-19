@@ -18,6 +18,7 @@
 * https://github.com/thecodemonkey/SimilaritySearch/tree/main
 
 ## Articles
+* https://github.com/spring-ai-community/awesome-spring-ai?tab=readme-ov-file
 * https://blogs.vmware.com/tanzu/production-worthy-ai-with-spring-ai-1-0/
 * https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
 * https://medium.com/@TheCodemonkey/semantic-search-with-embeddings-in-spring-kotlin-83e2c2f3406f
