@@ -16,6 +16,7 @@
 * https://github.com/habuma/tpapi-mcp-server
 
 * https://github.com/thecodemonkey/SimilaritySearch/tree/main
+* https://github.com/spring-petclinic/spring-petclinic-ai/tree/main
 
 ## Articles
 * https://github.com/spring-ai-community/awesome-spring-ai?tab=readme-ov-file
