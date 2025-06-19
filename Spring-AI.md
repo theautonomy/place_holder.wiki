@@ -20,6 +20,7 @@
 * https://github.com/salmar/documentgpt-spring-ai/tree/main
 
 ## Articles
+* https://docs.spring.io/spring-ai/reference/concepts.html (nice diagrams)
 * https://github.com/spring-ai-community/awesome-spring-ai?tab=readme-ov-file
 * https://spring.io/blog/2025/05/20/your-first-spring-ai-1
 * https://blogs.vmware.com/tanzu/production-worthy-ai-with-spring-ai-1-0/
