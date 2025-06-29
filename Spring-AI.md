@@ -19,6 +19,7 @@
 * https://github.com/spring-petclinic/spring-petclinic-ai/tree/main
 * https://github.com/salmar/documentgpt-spring-ai/tree/main
 * https://github.com/teachingai/spring-ai-examples
+* https://github.com/sivaprasadreddy/sivalabs-mcp/tree/main
 
 ## Articles
 * https://docs.spring.io/spring-ai/reference/concepts.html (nice diagrams)
