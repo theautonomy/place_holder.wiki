@@ -20,6 +20,8 @@
 * https://github.com/salmar/documentgpt-spring-ai/tree/main
 * https://github.com/teachingai/spring-ai-examples
 * https://github.com/sivaprasadreddy/sivalabs-mcp/tree/main
+* https://github.com/theautonomy/practical-ai-in-java
+* https://github.com/theautonomy/ai-patterns-ui
 
 ## Articles
 * https://docs.spring.io/spring-ai/reference/concepts.html (nice diagrams)
