@@ -22,6 +22,8 @@
 * https://github.com/sivaprasadreddy/sivalabs-mcp/tree/main
 * https://github.com/theautonomy/practical-ai-in-java
 * https://github.com/theautonomy/ai-patterns-ui
+* https://github.com/theautonomy/edu-search-ai
+* https://github.com/theautonomy/food-semantic-search-app
 
 ## Articles
 * https://docs.spring.io/spring-ai/reference/concepts.html (nice diagrams)
