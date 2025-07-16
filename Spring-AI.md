@@ -25,12 +25,18 @@
 * https://github.com/theautonomy/edu-search-ai
 * https://github.com/theautonomy/food-semantic-search-app
 
+* https://github.com/paradigmadigital/learning-spring-ai-demo/tree/springai-ollama-init-demo
+
 ## Articles
 * https://docs.spring.io/spring-ai/reference/concepts.html (nice diagrams)
 * https://github.com/spring-ai-community/awesome-spring-ai?tab=readme-ov-file
 * https://spring.io/blog/2025/05/20/your-first-spring-ai-1
 * https://blogs.vmware.com/tanzu/production-worthy-ai-with-spring-ai-1-0/
 * https://javapro.io/2025/04/22/building-ai-driven-applications-with-spring-ai/
+* https://en.paradigmadigital.com/dev/deep-learning-spring-ai-getting-started/
+* https://en.paradigmadigital.com/dev/deep-learning-spring-ai-multimodularity-prompts-observability/
+* https://paradigma-digital.medium.com/deep-learning-about-spring-ai-advisors-structured-output-and-tool-calling-38abc6c1d97b
+
 * https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-patterns
 * https://medium.com/@TheCodemonkey/semantic-search-with-embeddings-in-spring-kotlin-83e2c2f3406f
 * https://wiki.hiwepy.com/docs/spring-ai/spring-ai-1fhoghvb7ak5g
