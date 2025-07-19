@@ -41,5 +41,7 @@
 * https://medium.com/@TheCodemonkey/semantic-search-with-embeddings-in-spring-kotlin-83e2c2f3406f
 * https://wiki.hiwepy.com/docs/spring-ai/spring-ai-1fhoghvb7ak5g
 
+* https://vaadin.com/blog/advanced-rag-techniques-with-spring-ai
+
 ## Presentations
 * MCP Quick Start: https://nfjs-slides.s3.us-east-2.amazonaws.com/webinar-slides/2025/143_webinar_mcp_1750434239272.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250621T185921Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259199&X-Amz-Credential=AKIAUWBVM35YRO7WMCVA%2F20250621%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Signature=44336e20752df204c1ec01a42de20cc5f276d69e3c8d5b90fdbb1d9e4570083a
