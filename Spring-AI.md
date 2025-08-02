@@ -49,3 +49,4 @@
 
 ## Presentations
 * MCP Quick Start: https://nfjs-slides.s3.us-east-2.amazonaws.com/webinar-slides/2025/143_webinar_mcp_1750434239272.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250621T185921Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259199&X-Amz-Credential=AKIAUWBVM35YRO7WMCVA%2F20250621%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Signature=44336e20752df204c1ec01a42de20cc5f276d69e3c8d5b90fdbb1d9e4570083a
+* Spring AI - https://github.com/kousen/Spring_AI_Training_Course/blob/main/slides-export.pdf
