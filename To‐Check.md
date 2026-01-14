@@ -6,3 +6,4 @@
 ** https://www.infoq.com/articles/infusing-ai-java/?utm_source=linkedin&utm_medium=link&utm_campaign=calendar
 ** https://www.infoq.com/articles/spring-ai-1-0/?utm_source=linkedin&utm_medium=link&utm_campaign=calendar
 ** https://www.infoq.com/articles/jakarta-ee-11-overview/?utm_source=linkedin&utm_medium=link&utm_campaign=calendar
+* https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills
