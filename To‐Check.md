@@ -8,3 +8,4 @@
 ** https://www.infoq.com/articles/jakarta-ee-11-overview/?utm_source=linkedin&utm_medium=link&utm_campaign=calendar
 * https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills
 * https://github.com/michaelisvy/ai-driven-dev
+* https://github.com/danvega/spring-security-mfa-totp/tree/master
