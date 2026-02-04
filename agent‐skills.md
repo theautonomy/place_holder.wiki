@@ -5,3 +5,5 @@
 * https://medium.com/spillwave-solutions/mastering-agentic-skills-the-complete-guide-to-building-effective-agent-skills-d3fe57a058f1
 
 * https://github.com/github/awesome-copilot/tree/main
+
+* https://github.com/adityamparikh/spring-boot-4-migration-skill
