@@ -3,6 +3,7 @@
 
 * https://medium.com/@richardhightower/agent-skills-the-universal-standard-transforming-how-ai-agents-work-fc7397406e2e
 * https://medium.com/spillwave-solutions/mastering-agentic-skills-the-complete-guide-to-building-effective-agent-skills-d3fe57a058f1
+* https://medium.com/@richardhightower
 
 * https://github.com/github/awesome-copilot/tree/main
 
