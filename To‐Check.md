@@ -12,3 +12,5 @@
 
 * https://www.moderne.ai/blog/spring-boot-4x-migration-guide
 * https://www.moderne.ai/blog/spring-boot-4-upgrade-insights
+
+* https://addozhang.medium.com/openrewrite-learning-part-1-basics-and-principles-642c8c9fe645
