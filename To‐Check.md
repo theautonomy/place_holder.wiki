@@ -11,3 +11,4 @@
 * https://github.com/danvega/spring-security-mfa-totp/tree/master
 
 * https://www.moderne.ai/blog/spring-boot-4x-migration-guide
+* https://www.moderne.ai/blog/spring-boot-4-upgrade-insights
