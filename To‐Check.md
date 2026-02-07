@@ -9,3 +9,5 @@
 * https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills
 * https://github.com/michaelisvy/ai-driven-dev
 * https://github.com/danvega/spring-security-mfa-totp/tree/master
+
+* https://www.moderne.ai/blog/spring-boot-4x-migration-guide
