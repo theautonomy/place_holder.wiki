@@ -14,3 +14,6 @@
 * https://www.moderne.ai/blog/spring-boot-4-upgrade-insights
 
 * https://addozhang.medium.com/openrewrite-learning-part-1-basics-and-principles-642c8c9fe645
+* https://addozhang.medium.com/openrewrite-learning-part-3-recipes-and-visitors-71927fcf0e20
+* https://addozhang.medium.com/openrewrite-learning-notes-4-creating-complex-lst-with-javatemplate-ca4655637237
+* https://addozhang.medium.com/one-command-to-transform-legacy-spring-rest-api-into-mcp-services-in-seconds-with-openrewrite-dbaf0e8e68fe
