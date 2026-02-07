@@ -8,3 +8,5 @@
 * https://github.com/github/awesome-copilot/tree/main
 
 * https://github.com/adityamparikh/spring-boot-4-migration-skill
+
+* https://atbug.com/agent-skills-reusable-ecosystem-for-ai-agents/
