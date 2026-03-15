@@ -13,3 +13,13 @@ changes
 development
 * Review all AI-generated code before accepting
 * Test generated code thoroughly
+
+
+# Development Process
+* Start with clean git state
+* Generate tests if none exist
+* Commit checkpoints regularly
+* Use Claude for git workflows (commits, issues, merges)
+* Use git worktrees for parallel sessions on different branches
+* Review changes before accepting
+* Test generated code thoroughly
