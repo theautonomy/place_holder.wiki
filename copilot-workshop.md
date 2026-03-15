@@ -17,6 +17,10 @@
 * Trace dependencies
 * Identify frameworks
 * Reference specific files with @path/to/file.java
+* Understand unfamiliar codebases
+* Trace dependencies and data flow
+* Find patterns and conventions
+* Generate architecture documentation
 
 # Test Generation
 * Unit test creation
@@ -30,11 +34,21 @@
 * Pattern replacement
 * Modern syntax adoption
 
+# Refactoring & Modernization
+* Upgrade legacy code patterns
+* Apply modern language features
+* Improve code organization
+* Fix anti-patterns
+
 # Git Integration
 * Commit message generation
 * Branch management
 * Merge conflict resolution
 * Pull request creation
+* Generate commit messages
+* Create pull request descriptions
+* Analyze diffs and changes
+* Resolve merge conflicts
 
 # Documentation Generation
 * Inline comments
@@ -42,12 +56,18 @@
 * API documentation
 * Architecture docs
 * CLAUDE.md project configuration (covered later)
+* Architecture diagrams (Mermaid)
+* Code comments and docstrings
 
 # Debugging Workflows
 * Error message analysis
 * Stack trace navigation
 * Configuration debugging
 * Integration debugging
+* Analyze error messages and stack traces
+* Identify root causes
+* Suggest fixes with context
+* Test and verify solutions
 
 # Working with Images
 * Drag and drop images into Claude Code window
@@ -56,6 +76,9 @@
 * Analyze UI designs, error screenshots, diagrams
 * Generate code from visual mockups
 * Debug visual issues and layouts
+
+# Shell Integration with ?
+# Slash command
 
 # Skills
 
@@ -70,6 +93,7 @@
 * Use iterative refinement for complex tasks
 * Include examples when possible to show desired
 patterns
+* Use file references to ground the conversation
 
 # Best Practices
 * Create a git branch first for any significant
