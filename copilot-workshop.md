@@ -126,3 +126,4 @@ development
 
 # Reference
 * https://github.com/microsoft/github-copilot-vibe-coding-workshop
+* https://github.com/github/awesome-copilot
