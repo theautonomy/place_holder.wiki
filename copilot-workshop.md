@@ -3,7 +3,13 @@
 * Core Skills: Testing, documentation, git operations
 * Customization: CLAUDE.md, custom commands, hooks, output styles
 * Extensibility: Skills, Plugins, MCP integration
-* Advanced: Plan Mode, Subagents, Extended Thinking, SDKs
+* Advanced: Plan Mode, Subagents, Extended Thinking, SDK
+
+# Creating Projects from Scratch
+* Start from nothing: Empty directory + idea = working application
+* Iterative development: Concept → foundation → enhancements
+* Full-stack creation: UI, logic, styling, tests in one session
+* Real example: Our lyrics-trainer exercise started exactly this way
 
 # Effective Prompting & Best Practices
 * Effective Prompting
