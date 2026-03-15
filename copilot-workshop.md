@@ -1,3 +1,10 @@
+# Topics Covered
+* Foundation: Installation, CLI basics, code exploration
+* Core Skills: Testing, documentation, git operations
+* Customization: CLAUDE.md, custom commands, hooks, output styles
+* Extensibility: Skills, Plugins, MCP integration
+* Advanced: Plan Mode, Subagents, Extended Thinking, SDKs
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
