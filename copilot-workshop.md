@@ -24,6 +24,12 @@
 * Integration tests
 * Mock object setup
 
+# Refactoring Capabilities
+* Multi-file operations
+* Smart refactoring
+* Pattern replacement
+* Modern syntax adoption
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
