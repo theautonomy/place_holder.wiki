@@ -129,3 +129,4 @@ development
 * https://github.com/github/awesome-copilot
 * https://github.com/microsoft/github-copilot-workshops-full?tab=readme-ov-file
 * https://github.com/microsoft/github-copilot-workshops-labs/tree/main
+* https://github.com/microsoft/workshop-template/tree/main
