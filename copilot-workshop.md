@@ -30,6 +30,12 @@
 * Pattern replacement
 * Modern syntax adoption
 
+# Git Integration
+* Commit message generation
+* Branch management
+* Merge conflict resolution
+* Pull request creation
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
