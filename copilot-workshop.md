@@ -11,6 +11,14 @@
 * Full-stack creation: UI, logic, styling, tests in one session
 * Real example: Our lyrics-trainer exercise started exactly this way
 
+# Code Exploration
+* Find files, functions, patterns
+* Understand system architecture
+* Trace dependencies
+* Identify frameworks
+* Reference specific files with @path/to/file.java
+
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
