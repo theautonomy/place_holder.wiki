@@ -36,6 +36,13 @@
 * Merge conflict resolution
 * Pull request creation
 
+# Documentation Generation
+* Inline comments
+* README.md files
+* API documentation
+* Architecture docs
+* CLAUDE.md project configuration (covered later)
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
