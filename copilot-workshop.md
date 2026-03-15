@@ -43,6 +43,12 @@
 * Architecture docs
 * CLAUDE.md project configuration (covered later)
 
+# Debugging Workflows
+* Error message analysis
+* Stack trace navigation
+* Configuration debugging
+* Integration debugging
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
