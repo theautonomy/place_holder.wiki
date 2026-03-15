@@ -23,3 +23,9 @@ development
 * Use git worktrees for parallel sessions on different branches
 * Review changes before accepting
 * Test generated code thoroughly
+
+# Team Collaboration
+* Share CLAUDE.md configurations
+* Document successful patterns
+* Review AI-generated code together
+* Establish team conventions
