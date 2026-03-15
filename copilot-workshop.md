@@ -49,6 +49,14 @@
 * Configuration debugging
 * Integration debugging
 
+# Working with Images
+* Drag and drop images into Claude Code window
+* Copy/paste with Ctrl+V (not Cmd+V even on a Mac!)
+* Provide file path: "Analyze this image:/path/to/screenshot.png "
+* Analyze UI designs, error screenshots, diagrams
+* Generate code from visual mockups
+* Debug visual issues and layouts
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
