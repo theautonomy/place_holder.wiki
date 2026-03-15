@@ -118,3 +118,6 @@ development
 * Document successful patterns
 * Review AI-generated code together
 * Establish team conventions
+
+# Reference
+* https://github.com/microsoft/github-copilot-vibe-coding-workshop
