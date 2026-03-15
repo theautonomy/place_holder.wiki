@@ -57,6 +57,12 @@
 * Generate code from visual mockups
 * Debug visual issues and layouts
 
+# Skills
+
+# Plugins
+
+# MCP
+
 # Effective Prompting & Best Practices
 * Effective Prompting
 * Be specific about what you want to achieve
