@@ -18,6 +18,11 @@
 * Identify frameworks
 * Reference specific files with @path/to/file.java
 
+# Test Generation
+* Unit test creation
+* Edge case identification
+* Integration tests
+* Mock object setup
 
 # Effective Prompting & Best Practices
 * Effective Prompting
