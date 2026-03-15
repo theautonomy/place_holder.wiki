@@ -131,3 +131,4 @@ development
 * https://github.com/microsoft/github-copilot-workshops-labs/tree/main
 * https://github.com/microsoft/workshop-template/tree/main
 * https://github.com/microsoft/github-copilot-modernization/tree/main
+* https://learn.microsoft.com/en-us/azure/developer/java/migration/migrate-github-copilot-app-modernization-for-java-quickstart-assess-migrate
