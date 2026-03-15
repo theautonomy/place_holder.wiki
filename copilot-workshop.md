@@ -1,3 +1,8 @@
+# Workshop Objectives
+* Build applications using GitHub Copilot Agent Mode.
+* Add custom instruction to GitHub Copilot so that you have more control over GitHub Copilot.
+* Add various MCP servers to GitHub Copilot so that you build the applications more precisely.
+
 # Topics Covered
 * Foundation: Installation, CLI basics, code exploration
 * Core Skills: Testing, documentation, git operations
