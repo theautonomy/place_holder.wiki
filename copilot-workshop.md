@@ -134,6 +134,11 @@ development
 7. **Review** — Review AI-generated code
 8. **Commit** — Only after the build passes
 
+# Your role
+* Architect
+* Collaborate with AI
+* Review and guide
+
 # Reference
 * https://github.com/microsoft/github-copilot-vibe-coding-workshop
 * https://github.com/github/awesome-copilot
