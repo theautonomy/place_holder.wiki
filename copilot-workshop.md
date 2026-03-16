@@ -165,4 +165,61 @@ development
 you'll be the architect. The AI agent will be the builder. We'll establish a strict, repeatable workflow built around context management, custom commands, and subagents. You'll learn how to run tests, review AI output critically, and catch mistakes before they become problems.
 
 The focus isn't on syntax — it's on workflow: how to communicate with these tools, how to iterate on their output, and how to build complete projects faster than you ever could before.
+
+the technology stack is not the point. Everything you learn here — the planning process, prompting strategies, context management, documentation practices — applies to any stack, any project type. If you walk away understanding the workflow, you can apply it anywhere.
+```
+
+# Key Principles for Good Prompts
+
+**1. Be Specific About Features**
+Don't say "user authentication" - say "email/password login with JWT tokens, password reset flow, and protected routes"
+
+**2. Define Your Tech Stack**
+Don't let AI guess. Specify: React or Vue? Tailwind or styled-components? REST or GraphQL?
+
+**3. Set Quality Expectations**
+
+- Mention error handling
+- Request loading states
+- Ask for responsive design
+- Specify accessibility needs
+
+**4. Provide Context**
+If this component fits into existing code, explain that. "This will integrate with my existing Express API that returns user data in this format: {...}"
+
+**5. Break Down Complex Tasks**
+Instead of "build a complete dashboard," start with "create the layout structure with sidebar and main content area, then we'll add components one by one"
+
+**6. Give Visual References**
+"Make it look like Stripe's dashboard" or "use a card-based layout like Trello" gives AI clear direction
+
+**7. Ask for Explanation When Learning**
+Add: "Explain your approach and any important implementation details" when you want to understand, not just copy-paste
+
+## Example Template
+
+In large projects, I generally create my context documents before I do any prompts. This has a ton of information about what I want how I want it built. Then I'll tell the AI to read those documents, but if you're prompting directly with no context files, this is a good template to use:
+
+```
+I want to build [SPECIFIC FEATURE/COMPONENT]
+
+FEATURES:
+- [Feature 1]
+- [Feature 2]
+- [Feature 3]
+
+TECHNICAL REQUIREMENTS:
+- [Framework/Library versions]
+- [Styling approach]
+- [State management if relevant]
+
+CONSTRAINTS:
+- [Any limitations or requirements]
+- [Performance considerations]
+- [Browser support needs]
+
+CONTEXT:
+[Any relevant existing code or architecture]
+
+[OPTIONAL: Start with X, then we'll add Y]
 ```
