@@ -3,6 +3,15 @@
 * Add custom instruction to GitHub Copilot so that you have more control over GitHub Copilot.
 * Add various MCP servers to GitHub Copilot so that you build the applications more precisely.
 
+# Planning
+* Problem - what the problem are we solving
+* Users - who is this for
+* Features - what does MVP need
+* Data - What are we consuming and storing
+* Tech - What stack are we using
+* UI/UX - How should this look and feel
+* Document - docs and context
+
 # Topics Covered
 * Foundation: Installation, CLI basics, code exploration
 * Core Skills: Testing, documentation, git operations
