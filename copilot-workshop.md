@@ -124,6 +124,16 @@ development
 * Review AI-generated code together
 * Establish team conventions
 
+# Development Workflow
+1. **Document** — Write the feature spec in `context/current-feature.md`
+2. **Branch** — Create a new branch (`feature/[name]` or `fix/[name]`)
+3. **Implement** — Build the feature with AI assistance
+4. **Create Tests** - Create unit tests for server actions
+5. **Run Tests** — Verify in the browser, run `npm run build` and `npm run test`
+6. **Iterate** — Adjust as needed
+7. **Review** — Review AI-generated code
+8. **Commit** — Only after the build passes
+
 # Reference
 * https://github.com/microsoft/github-copilot-vibe-coding-workshop
 * https://github.com/github/awesome-copilot
