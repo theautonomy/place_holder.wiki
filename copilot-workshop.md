@@ -159,3 +159,10 @@ development
 * https://github.com/microsoft/workshop-template/tree/main
 * https://github.com/microsoft/github-copilot-modernization/tree/main
 * https://learn.microsoft.com/en-us/azure/developer/java/migration/migrate-github-copilot-app-modernization-for-java-quickstart-assess-migrate
+
+# Notes
+```
+you'll be the architect. The AI agent will be the builder. We'll establish a strict, repeatable workflow built around context management, custom commands, and subagents. You'll learn how to run tests, review AI output critically, and catch mistakes before they become problems.
+
+The focus isn't on syntax — it's on workflow: how to communicate with these tools, how to iterate on their output, and how to build complete projects faster than you ever could before.
+```
