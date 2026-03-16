@@ -143,6 +143,9 @@ development
 7. **Review** — Review AI-generated code
 8. **Commit** — Only after the build passes
 
+# AI workflow
+* Diagram
+
 # Your role
 * Architect
 * Collaborate with AI
