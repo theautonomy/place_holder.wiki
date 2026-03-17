@@ -167,6 +167,14 @@ you'll be the architect. The AI agent will be the builder. We'll establish a str
 The focus isn't on syntax — it's on workflow: how to communicate with these tools, how to iterate on their output, and how to build complete projects faster than you ever could before.
 
 the technology stack is not the point. Everything you learn here — the planning process, prompting strategies, context management, documentation practices — applies to any stack, any project type. If you walk away understanding the workflow, you can apply it anywhere.
+
+start by creating a project spec file with all the main features that I want
+
+Bootstrap Your Projects
+
+project context - instructions file
+
+Coding Standards & Interaction Rules
 ```
 
 # Key Principles for Good Prompts
