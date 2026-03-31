@@ -10,3 +10,7 @@
 * https://github.com/adityamparikh/spring-boot-4-migration-skill
 
 * https://atbug.com/agent-skills-reusable-ecosystem-for-ai-agents/
+
+* https://github.com/luongnv89/claude-howto/tree/main/03-skills
+
+* https://tw93.fun/2026-03-12/claude.html
