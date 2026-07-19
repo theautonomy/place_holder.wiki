@@ -1,6 +1,6 @@
-* https://github.com/hantsy/spring-security-oauth2-resourceserver-example
-* https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/ServiceLocatorFactoryBean.html
 
+* https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/ServiceLocatorFactoryBean.html
+* https://github.com/hantsy/spring-security-oauth2-resourceserver-example
 * https://github.com/wdkeyser02/Spring-Boot-Security-part06
 * https://www.linkedin.com/posts/infoq_java-infoq-stayahead-activity-7415359109044273152-H9aT/?rcm=ACoAAACXdIABb8VbfXttpb7WA9oliQsXOS5rEgw
 * https://www.infoq.com/articles/rag-with-spring-mongo-open-ai/?utm_source=linkedin&utm_medium=link&utm_campaign=calendar
