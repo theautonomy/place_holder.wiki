@@ -1,3 +1,4 @@
+* https://github.com/MadsLorentzen/ai-job-search
 
 * https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/ServiceLocatorFactoryBean.html
 * https://github.com/hantsy/spring-security-oauth2-resourceserver-example
