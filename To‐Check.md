@@ -1,3 +1,4 @@
+* https://java-design-patterns.com/patterns/curiously-recurring-template-pattern/
 * https://github.com/MadsLorentzen/ai-job-search
 
 * https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/ServiceLocatorFactoryBean.html
