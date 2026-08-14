@@ -1,3 +1,7 @@
+what comes from Github, stays in Github
+What stays in Github, builds in Github
+What builds in Github, deploy in Github
+
 * https://java-design-patterns.com/patterns/curiously-recurring-template-pattern/
 * https://github.com/MadsLorentzen/ai-job-search
 
