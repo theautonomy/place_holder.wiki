@@ -23,3 +23,5 @@ Claude code: ask your input tool
 https://www.demoproapp.com/
 
 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+❯ @"claude-code-guide (agent)"  how to create skills
