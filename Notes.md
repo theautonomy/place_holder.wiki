@@ -16,3 +16,6 @@ D:\xxx\dev\ai\developers-guide-to-ai\part4>pip install -r requirements.txt
 D:\xxx\dev\ai\developers-guide-to-ai\part4>pip install jupyter
 
 D:\xxx\dev\ai\developers-guide-to-ai\part4>jupyter notebook .
+
+----
+Claude code: ask your input tool
