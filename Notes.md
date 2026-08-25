@@ -26,7 +26,11 @@ https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
 ❯ @"claude-code-guide (agent)"  how to create skills
 
----- Resilience design
+The better the input the better the output
+
+---- 
+
+Resilience design
 * https://www.geeksforgeeks.org/system-design/microservices-resilience-patterns/
 
 * https://aws.amazon.com/blogs/database/building-resilient-applications-design-patterns-for-handling-database-outages/
