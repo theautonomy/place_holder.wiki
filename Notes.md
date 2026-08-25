@@ -25,3 +25,14 @@ https://www.demoproapp.com/
 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
 ❯ @"claude-code-guide (agent)"  how to create skills
+
+---- Resilience design
+* https://www.geeksforgeeks.org/system-design/microservices-resilience-patterns/
+
+* https://aws.amazon.com/blogs/database/building-resilient-applications-design-patterns-for-handling-database-outages/
+
+* https://www.codecentric.de/en/knowledge-hub/blog/resilience-design-patterns-retry-fallback-timeout-circuit-breaker
+
+* https://codefarm0.medium.com/resilience-patterns-in-distributed-systems-bc847ee2533c
+
+* 
