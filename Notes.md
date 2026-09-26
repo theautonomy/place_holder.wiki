@@ -44,3 +44,13 @@ Resilience design
 ----
 Swagger ui
 * https://www.javathinking.com/blog/spring-boot-3-configure-spring-security-to-allow-swagger-ui/
+```
+Method 2: Spring Boot & Springdoc OpenAPI
+If your API documentation is auto-generated in a Java ecosystem using springdoc-openapi, you don't need to write custom JavaScript. You can toggle this behavior directly from your configuration file.
+Add the following property to your application.properties or application.yml:
+properties
+# Automatically extracts XSRF-TOKEN from cookies and sends it in the X-XSRF-TOKEN header
+springdoc.swagger-ui.csrf.enabled=true
+Use code with caution.
+Note: Ensure your Spring Security setup is also configured to accept X-XSRF-TOKEN as a valid header name (which is the default configuration for CookieCsrfTokenRepository.withHttpOnlyFalse()).
+```
