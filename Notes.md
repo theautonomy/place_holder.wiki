@@ -40,3 +40,7 @@ Resilience design
 * https://codefarm0.medium.com/resilience-patterns-in-distributed-systems-bc847ee2533c
 
 * 
+
+----
+Swagger ui
+* https://www.javathinking.com/blog/spring-boot-3-configure-spring-security-to-allow-swagger-ui/
