@@ -75,7 +75,7 @@ AGENTS.md vs copilot instructins vs CLAUDE.md
 
 ## Cross-tool conventions
 See @AGENTS.md for conventions shared with Codex and other agentic tools.
-```
+
 
 - The `@` import keeps a single source of truth without duplicating content
 
