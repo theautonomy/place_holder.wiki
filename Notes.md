@@ -57,4 +57,26 @@ Note: Ensure your Spring Security setup is also configured to accept X-XSRF-TOKE
 ------------
 AGENTS.md vs copilot instructins vs CLAUDE.md
 * https://writoria.net/agents-md-vs-copilot-instructions-vs-claude-md/
+
+```
+# AGENTS.md vs CLAUDE.md (the fallback rule)
+
+<v-clicks>
+
+- **`AGENTS.md`** is the cross-tool convention (Codex, etc.)
+- **Since 2.1.277, Claude Code reads `AGENTS.md` — but only when the project has no `CLAUDE.md`** (toggle: `/config` → **Project instructions**; not yet on Bedrock / Vertex / Foundry)
+- **The trap that remains**: with *both* files present, `CLAUDE.md` wins and `AGENTS.md` is silently ignored
+- **Bridge pattern** — reference `AGENTS.md` from `CLAUDE.md` so Claude Code picks up both:
+
+```markdown
+# CLAUDE.md
+…project-specific guidance for Claude Code…
+
+## Cross-tool conventions
+See @AGENTS.md for conventions shared with Codex and other agentic tools.
+```
+
+- The `@` import keeps a single source of truth without duplicating content
+
+</v-clicks>
 ```
