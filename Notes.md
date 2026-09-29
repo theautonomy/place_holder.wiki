@@ -53,6 +53,7 @@ properties
 springdoc.swagger-ui.csrf.enabled=true
 Use code with caution.
 Note: Ensure your Spring Security setup is also configured to accept X-XSRF-TOKEN as a valid header name (which is the default configuration for CookieCsrfTokenRepository.withHttpOnlyFalse()).
+```
 
 ------------
 AGENTS.md vs copilot instructins vs CLAUDE.md
