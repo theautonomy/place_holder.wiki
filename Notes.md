@@ -59,6 +59,15 @@ Note: Ensure your Spring Security setup is also configured to accept X-XSRF-TOKE
 AGENTS.md vs copilot instructins vs CLAUDE.md
 * https://writoria.net/agents-md-vs-copilot-instructions-vs-claude-md/
 
+[AGENTS.md](https://agents.md/) is a simple, open format for guiding coding agents.
+
+Think of AGENTS.md as a README for agents: a dedicated, predictable place to provide context and instructions to help AI coding agents work on your project.
+
+* https://agents.md/
+* https://github.com/agentsmd/agents.md
+* https://agents.md/#examples
+* https://code.visualstudio.com/docs/agent-customization/custom-instructions#_use-an-agentsmd-file
+
 ```
 # AGENTS.md vs CLAUDE.md (the fallback rule)
 
