@@ -42,7 +42,7 @@ Resilience design
 * 
 
 ----
-Swagger ui
+Swagger ui with CSRF protection
 * https://www.javathinking.com/blog/spring-boot-3-configure-spring-security-to-allow-swagger-ui/
 ```
 Method 2: Spring Boot & Springdoc OpenAPI
@@ -53,4 +53,8 @@ properties
 springdoc.swagger-ui.csrf.enabled=true
 Use code with caution.
 Note: Ensure your Spring Security setup is also configured to accept X-XSRF-TOKEN as a valid header name (which is the default configuration for CookieCsrfTokenRepository.withHttpOnlyFalse()).
+
+------------
+AGENTS.md vs copilot instructins vs CLAUDE.md
+* https://writoria.net/agents-md-vs-copilot-instructions-vs-claude-md/
 ```
