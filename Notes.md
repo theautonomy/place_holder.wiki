@@ -67,6 +67,7 @@ Think of AGENTS.md as a README for agents: a dedicated, predictable place to pro
 * https://github.com/agentsmd/agents.md
 * https://agents.md/#examples
 * https://code.visualstudio.com/docs/agent-customization/custom-instructions#_use-an-agentsmd-file
+* https://github.blog/changelog/2025-08-28-copilot-coding-agent-now-supports-agents-md-custom-instructions/
 
 ```
 # AGENTS.md vs CLAUDE.md (the fallback rule)
